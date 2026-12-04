@@ -8,7 +8,7 @@ export const GET: APIRoute = () => {
     apps: apps.map((app) => ({
       name: app.name,
       slug: app.slug,
-      url: appUrl(app.slug),
+      url: appUrl(app),
       description: app.description,
       status: app.status,
       stack: app.stack ?? [],

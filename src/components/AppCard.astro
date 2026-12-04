@@ -10,7 +10,7 @@ interface Props {
 
 const { app, lang } = Astro.props;
 const t = useTranslations(lang);
-const url = appUrl(app.slug);
+const url = appUrl(app);
 const isOnline = app.status !== "soon";
 
 const statusStyles = {
@@ -55,7 +55,7 @@ const statusStyles = {
 					: "text-neutral-500",
 			]}
 		>
-			{app.slug}
+			{new URL(url).hostname}
 		</span>
 		{isOnline && (
 			<span class="text-neutral-400 transition-transform group-hover:translate-x-0.5">
