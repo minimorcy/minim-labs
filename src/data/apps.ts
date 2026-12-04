@@ -31,6 +31,7 @@ export const apps: AppEntry[] = [
       en: "The Pokémon Champions meta in real time.",
     },
     status: "live",
+    stack: ["Astro", "Svelte", "Tailwind", "SQLite", "Node.js", "Docker"],
   },
   {
     name: "Battle Lens",
@@ -40,6 +41,17 @@ export const apps: AppEntry[] = [
       en: "Instant info card for your opponent in Pokémon games, on any PC emulator.",
     },
     status: "live",
+    stack: ["Python", "PyQt6", "Windows OCR", "NumPy", "PyInstaller"],
+  },
+  {
+    name: "Cliffhanger",
+    slug: "cliffhanger.minim-labs.app",
+    description: {
+      es: "Sigue tus series y películas: qué capítulo toca, próximos estrenos y avisos cuando llegan a una plataforma.",
+      en: "Track your shows and movies: which episode is next, upcoming releases and alerts when they land on a platform.",
+    },
+    status: "live",
+    stack: ["TypeScript", "React", "Hono", "SQLite", "Web Push", "Docker"],
   },
   {
     name: "CeArt",
@@ -49,6 +61,7 @@ export const apps: AppEntry[] = [
       en: "A word game where you win when your thoughts match.",
     },
     status: "building",
+    stack: ["Node.js", "Socket.IO", "JavaScript", "Tailwind", "fastText", "Docker"],
   },
   {
     name: "Fishduction",
@@ -58,6 +71,7 @@ export const apps: AppEntry[] = [
       en: "Alien fishing arcade game for mobile: abduct monsters and blast them out of the sky.",
     },
     status: "soon",
+    stack: ["TypeScript", "Phaser", "Vite", "Capacitor", "Firebase", "AdMob"],
   },
   {
     name: "ARC Raiders Database",
