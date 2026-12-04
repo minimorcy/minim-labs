@@ -24,7 +24,7 @@ export const apps: AppEntry[] = [
     status: "live",
   },
   {
-    name: "Metapulse",
+    name: "MetaPulse",
     slug: "metapulse.minim-labs.app",
     description: {
       es: "El meta de Pokémon Champions en tiempo real.",
@@ -34,7 +34,7 @@ export const apps: AppEntry[] = [
     stack: ["Astro", "Svelte", "Tailwind", "SQLite", "Node.js", "Docker"],
   },
   {
-    name: "Battle Lens",
+    name: "BattleLens",
     slug: "battlelens.minim-labs.app",
     description: {
       es: "Ficha instantánea del Pokémon rival para juegos de Pokémon en cualquier emulador de PC.",
