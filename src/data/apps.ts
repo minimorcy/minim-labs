@@ -11,6 +11,8 @@ export interface AppEntry {
   status: "live" | "building" | "soon";
   /** Technologies shown on the portfolio card */
   stack?: string[];
+  /** External link (e.g. a store page) when the app doesn't live at https://<slug> */
+  url?: string;
 }
 
 export const apps: AppEntry[] = [
@@ -70,7 +72,8 @@ export const apps: AppEntry[] = [
       es: "Juego arcade de pesca alienígena para móvil: abduce monstruos y derríbalos a tiros en el aire.",
       en: "Alien fishing arcade game for mobile: abduct monsters and blast them out of the sky.",
     },
-    status: "soon",
+    status: "live",
+    url: "https://play.google.com/store/apps/details?id=app.minimlabs.fishduction",
     stack: ["TypeScript", "Phaser", "Vite", "Capacitor", "Firebase", "AdMob"],
   },
   {
@@ -84,6 +87,6 @@ export const apps: AppEntry[] = [
   }
 ];
 
-export function appUrl(slug: string): string {
-  return `https://${slug}`;
+export function appUrl(app: AppEntry): string {
+  return app.url ?? `https://${app.slug}`;
 }
